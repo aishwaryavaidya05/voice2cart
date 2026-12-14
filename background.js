@@ -144,6 +144,11 @@ chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
       .catch((e) => sendResponse({ ok: false, error: String(e.message || e) }));
     return true; // keep the channel open for the async reply
   }
+  if (msg.type === 'SPEAK') {
+    // fallback when the page is not allowed to speak (needs "tts" in manifest permissions)
+    if (chrome.tts) chrome.tts.speak(String(msg.text || ''), { lang: msg.lang || 'en-IN', enqueue: false });
+    return;
+  }
   if (msg.type === 'OPEN_OPTIONS') chrome.runtime.openOptionsPage();
 });
 
