@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Voice to Cart",
+  "version": "0.1.0",
+  "description": "Speak a grocery order in Hindi, English or Hinglish and add it to your Zepto cart.",
+  "minimum_chrome_version": "110",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.groq.com/*",
+    "https://api.sarvam.ai/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "options_page": "options.html",
+  "action": { "default_title": "Voice to Cart settings" },
+  "content_scripts": [
+    {
+      "matches": ["https://*.zepto.com/*", "https://*.zeptonow.com/*"],
+      "js": [
+        "content/config.js",
+        "content/parser.js",
+        "content/matcher.js",
+        "content/stt.js",
+        "content/driver.js",
+        "content/ui.js",
+        "content/main.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
