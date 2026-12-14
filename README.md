@@ -1,8 +1,21 @@
-# Voice to Cart
+# Voice2Cart
 
 Chrome extension: say a grocery order in Hindi, English or Hinglish and it is added to your Zepto web cart.
 No build step, no Node needed. Works on any PC with desktop Chrome.
 
+# Voice2Cart
+
+**Demo Video:** [Watch Demo](https://drive.google.com/file/d/1HeSkkjP9ssbTy-6xqlgNp0D-u_mgTkcY/view?usp=drive_link)
+
+**Documentation:** [View Documentation](https://docs.google.com/document/d/1Gw3a1G2hZ9q5rBn8qf48XgSoZk75_-w0zZY7WEZzTQI/edit?usp=sharing)
+
+**Platform:** Chrome Extension | Zepto | Hindi, English & Hinglish
+
+Say your grocery order in Hindi, English, or Hinglish, and Voice to Cart automatically finds and adds the requested products to your Zepto web cart.
+
+---
+
+## Run it (about 3 minutes)
 ## Run it (about 3 minutes)
 
 1. Unzip the folder anywhere.
@@ -61,8 +74,3 @@ Zepto's page can change. Open DevTools (F12) on a Zepto search page, press **Sca
 - "Results did not load": make sure you are logged in and a delivery location is set.
 
 After editing any file, click the reload icon on the extension card in `chrome://extensions`, then refresh the Zepto tab.
-
-## Known limits (MVP)
-
-- Desktop Chrome or Edge only. Speech goes to Google's servers (Web Speech API), so it needs internet.
-- Tested here on the parser, matcher and a mock product page. The live Zepto page is the part to verify on your machine first.
