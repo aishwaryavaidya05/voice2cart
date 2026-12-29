@@ -5,7 +5,7 @@ No build step, no Node needed. Works on any PC with desktop Chrome.
 
 # Voice2Cart
 
-**Demo Video:** [Watch Demo](https://drive.google.com/file/d/1HeSkkjP9ssbTy-6xqlgNp0D-u_mgTkcY/view?usp=drive_link)
+**Demo Video:** [Watch Demo](https://docs.google.com/videos/d/113fZYlCKzAYAzJjsT-j4YNAXKg7kKJOgQjea8HpI6sU/play?usp=sharing)
 
 **Documentation:** [View Documentation](https://docs.google.com/document/d/1Gw3a1G2hZ9q5rBn8qf48XgSoZk75_-w0zZY7WEZzTQI/edit?usp=sharing)
 
